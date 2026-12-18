@@ -1,0 +1,3 @@
+-keep class com.linkguard.app.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

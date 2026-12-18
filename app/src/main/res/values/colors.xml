@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lg_navy">#0B2545</color>
+    <color name="lg_green">#18A889</color>
+    <color name="lg_white">#FFFFFF</color>
+    <color name="lg_green_light">#DFF7F0</color>
+    <color name="lg_navy_secondary">#294766</color>
+    <color name="lg_text_secondary">#5A6B7D</color>
+    <color name="risk_low">#18A889</color>
+    <color name="risk_medium">#E0A100</color>
+    <color name="risk_high">#E8590C</color>
+    <color name="risk_critical">#C92A2A</color>
+</resources>

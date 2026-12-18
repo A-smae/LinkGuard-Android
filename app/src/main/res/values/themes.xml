@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LinkGuard" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/lg_navy</item>
+        <item name="colorPrimaryVariant">@color/lg_navy_secondary</item>
+        <item name="colorOnPrimary">@color/lg_white</item>
+        <item name="colorSecondary">@color/lg_green</item>
+        <item name="colorOnSecondary">@color/lg_white</item>
+        <item name="android:statusBarColor">@color/lg_navy</item>
+        <item name="android:windowBackground">@color/lg_green_light</item>
+        <item name="materialButtonStyle">@style/Widget.LinkGuard.Button</item>
+    </style>
+
+    <style name="Widget.LinkGuard.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+</resources>
